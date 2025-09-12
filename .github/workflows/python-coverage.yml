@@ -1,4 +1,4 @@
-Name: Pythons Covarage
+name: Python Covarage
 on:
   pull_request:
     branches: 
@@ -17,7 +17,7 @@ jobs:
       - name: Set up Python
         uses: actions/setup-python@v4
         with:
-          python-version: 3:13
+          python-version: 3.13
       - name: Install dependencies
         run: |
           pip install -r requirements.txt
