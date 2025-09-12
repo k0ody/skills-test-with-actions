@@ -1,4 +1,4 @@
-Name: Pythons Covarage
+name: Python Covarage
 on:
   pull_request:
     branches: 
